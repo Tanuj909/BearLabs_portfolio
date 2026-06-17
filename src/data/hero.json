@@ -1,0 +1,13 @@
+{
+  "title": "Crafting Premium Digital Experiences",
+  "subtitle": "We are a high-end design and engineering studio creating immersive websites, custom web applications, and stunning mobile interfaces.",
+  "bgImage": "/hero_bg.png",
+  "primaryBtn": {
+    "label": "View Projects",
+    "target": "#projects"
+  },
+  "secondaryBtn": {
+    "label": "Get in Touch",
+    "target": "#contact"
+  }
+}

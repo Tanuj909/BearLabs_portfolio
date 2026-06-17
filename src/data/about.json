@@ -1,0 +1,36 @@
+{
+  "title": "How We Work",
+  "subtitle": "We cover the complete product lifecycle, from initial discovery and design to deployment, maintenance, and growth marketing.",
+  "steps": [
+    {
+      "stepNumber": "01",
+      "title": "Requirement Gathering",
+      "description": "We start with deep discovery, stakeholder interviews, and user research to compile exact specifications and plan a robust architecture."
+    },
+    {
+      "stepNumber": "02",
+      "title": "Design & Prototyping",
+      "description": "We draft premium visual layouts, map user journeys, establish a custom design system, and create interactive mockups."
+    },
+    {
+      "stepNumber": "03",
+      "title": "Development & Engineering",
+      "description": "Our team builds clean, highly optimized frontend components and robust backend APIs following modern engineering patterns."
+    },
+    {
+      "stepNumber": "04",
+      "title": "Testing & Launch",
+      "description": "We run extensive cross-device tests, accessibility audits, and performance tuning before deploying securely to fast edge networks."
+    },
+    {
+      "stepNumber": "05",
+      "title": "Growth & Marketing",
+      "description": "After a successful launch, we optimize SEO, establish marketing channels, and set up analytics pipelines to drive initial traffic."
+    },
+    {
+      "stepNumber": "06",
+      "title": "Maintenance & Support",
+      "description": "We follow the complete lifecycle, providing security patches, routine backups, framework updates, and rapid feature iterations."
+    }
+  ]
+}

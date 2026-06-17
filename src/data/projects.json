@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "title": "Tailored SaaS Builder Platform",
+    "category": "SaaS Project",
+    "image": "/project_web.png",
+    "description": "An enterprise-grade SaaS builder that allows clients to launch customized businesses dynamically tailored to their exact requirements.",
+    "features": [
+      "Real-time notifications powered by end-to-end WebSocket integrations",
+      "Incremental Static Regeneration (ISR) for ultra-fast caching and load times",
+      "Server-Side Rendering (SSR) optimized for robust search engine indexing (SEO)",
+      "Role-based access control with secure token authentication"
+    ],
+    "techStack": {
+      "frontend": "Next.js, Tailwind CSS, WebSockets Client",
+      "backend": "Java, Spring Boot, Spring Security, WebSocket Server",
+      "database": "PostgreSQL, PostGIS (Geospatial Extensions)"
+    },
+    "liveLink": "https://saas-builder.example.com",
+    "githubLink": "https://github.com/example/saas-builder"
+  },
+  {
+    "id": 2,
+    "title": "On-Demand Delivery Rider App",
+    "category": "Logistics Platform",
+    "image": "/project_mobile.png",
+    "description": "A Porter-style delivery and logistics application designed for riders to accept jobs, navigate routes, and complete deliveries efficiently.",
+    "features": [
+      "Live rider location tracing using Google Maps SDK",
+      "Real-time delivery routing and distance calculation algorithms",
+      "Bi-directional WebSocket communication for dispatch coordination",
+      "In-memory tracking optimization using Redis pub/sub networks"
+    ],
+    "techStack": {
+      "frontend": "Flutter, WebSockets, Google Maps SDK",
+      "backend": "Java, Spring Boot, Redis, Spring Security",
+      "database": "PostgreSQL, PostGIS (Geospatial & Distance Queries)"
+    },
+    "liveLink": "https://delivery-rider.example.com",
+    "githubLink": "https://github.com/example/delivery-rider"
+  },
+  {
+    "id": 3,
+    "title": "Quantum Business Analytics Dashboard",
+    "category": "Analytical Dashboard",
+    "image": "/hero_bg.png",
+    "description": "An interactive, dark-themed analytics command center aggregating complex business parameters into high-fidelity dashboards.",
+    "features": [
+      "Interactive data visualizations including bar, area, and pie charts",
+      "Custom date-range filtering and dynamic query generation",
+      "Exportable financial reports and CSV/PDF summaries",
+      "Activity auditing logs with interactive timeline visualization"
+    ],
+    "techStack": {
+      "frontend": "React, Tailwind CSS, Recharts",
+      "backend": "Node.js, Express, RESTful APIs",
+      "database": "PostgreSQL"
+    },
+    "liveLink": "https://analytics-dashboard.example.com",
+    "githubLink": "https://github.com/example/analytics-dashboard"
+  }
+]

@@ -1,0 +1,7 @@
+[
+  { "label": "Home", "target": "#hero" },
+  { "label": "How We Work", "target": "#about" },
+  { "label": "Projects", "target": "#projects" },
+  { "label": "Expertise", "target": "#expertise" },
+  { "label": "Contact", "target": "#contact" }
+]

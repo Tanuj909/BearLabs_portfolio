@@ -1,0 +1,36 @@
+{
+  "title": "Specialized Expertise",
+  "subtitle": "We specialize in custom design, scalable software engineering, and secure cloud operations.",
+  "domains": [
+    {
+      "id": 1,
+      "title": "Analysis & Consulting",
+      "image": "/project_web.png"
+    },
+    {
+      "id": 2,
+      "title": "UI/UX Design",
+      "image": "/project_mobile.png"
+    },
+    {
+      "id": 3,
+      "title": "Mobile App Dev",
+      "image": "/project_mobile.png"
+    },
+    {
+      "id": 4,
+      "title": "Backend Development",
+      "image": "/hero_bg.png"
+    },
+    {
+      "id": 5,
+      "title": "Web Development",
+      "image": "/project_web.png"
+    },
+    {
+      "id": 6,
+      "title": "Cloud & Deployment",
+      "image": "/hero_bg.png"
+    }
+  ]
+}
